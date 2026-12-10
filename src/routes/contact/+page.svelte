@@ -56,7 +56,7 @@
 
 <div class="max-w-4xl mx-auto my-8 md:my-12 px-2">
 	<header class="space-y-3 mb-10">
-		<PageTitle title={ui[$lang].pages.contact} />
+		<PageTitle title={ui[$lang].pages.contact} description={copy.intro} />
 		<p class="text-base md:text-lg text-dark/75 max-w-2xl">
 			{copy.intro}
 		</p>
@@ -66,11 +66,11 @@
 		<div class="md:col-span-2 space-y-8">
 			<dl class="space-y-4 text-sm md:text-base">
 				<div class="space-y-0.5">
-					<dt class="text-xs text-dark/55">
+					<dt class="font-mono text-xs text-dark/55">
 						{copy.email}
 					</dt>
 					<dd class="flex items-center gap-2.5 flex-wrap">
-						<Fa icon={faEnvelope} class="text-primary text-sm shrink-0" />
+						<Fa icon={faEnvelope} class="text-dark/45 text-sm shrink-0" />
 						<a href="mailto:{email}" class="text-secondary hover:underline">
 							{email}
 						</a>
@@ -88,11 +88,11 @@
 
 				{#if phone}
 					<div class="space-y-0.5">
-						<dt class="text-xs text-dark/55">
+						<dt class="font-mono text-xs text-dark/55">
 							{copy.phone}
 						</dt>
 						<dd class="flex items-center gap-2.5">
-							<Fa icon={faPhone} class="text-primary text-sm shrink-0" />
+							<Fa icon={faPhone} class="text-dark/45 text-sm shrink-0" />
 							<a
 								href="tel:+{whatsapp ?? phone.replace(/\D/g, '')}"
 								class="text-secondary hover:underline"
@@ -105,11 +105,11 @@
 
 				{#if whatsapp}
 					<div class="space-y-0.5">
-						<dt class="text-xs text-dark/55">
+						<dt class="font-mono text-xs text-dark/55">
 							{copy.whatsapp}
 						</dt>
 						<dd class="flex items-center gap-2.5">
-							<Fa icon={faWhatsapp} class="text-primary text-base shrink-0" />
+							<Fa icon={faWhatsapp} class="text-dark/45 text-base shrink-0" />
 							<a
 								href="https://wa.me/{whatsapp}"
 								target="_blank"
@@ -124,11 +124,11 @@
 
 				{#if location}
 					<div class="space-y-0.5">
-						<dt class="text-xs text-dark/55">
+						<dt class="font-mono text-xs text-dark/55">
 							{copy.location}
 						</dt>
 						<dd class="flex items-center gap-2.5 text-dark/85">
-							<Fa icon={faLocationDot} class="text-primary text-sm shrink-0" />
+							<Fa icon={faLocationDot} class="text-dark/45 text-sm shrink-0" />
 							<span>{location}</span>
 						</dd>
 					</div>
@@ -136,7 +136,7 @@
 			</dl>
 
 			<div class="space-y-2.5 pt-3 border-t border-dark/10">
-				<h2 class="text-xs text-dark/55">
+				<h2 class="font-mono text-xs text-dark/55">
 					{copy.socials}
 				</h2>
 				<div class="text-lg flex flex-row items-center gap-5 text-dark">
@@ -145,7 +145,7 @@
 			</div>
 
 			<div class="space-y-2.5 pt-3 border-t border-dark/10">
-				<h2 class="text-xs text-dark/55">
+				<h2 class="font-mono text-xs text-dark/55">
 					{copy.cv}
 				</h2>
 				<div class="flex flex-wrap gap-2">
@@ -165,7 +165,7 @@
 		</div>
 
 		<div class="md:col-span-3 border border-dark/10 bg-light/45 p-6 md:p-8">
-			<h2 class="text-xl font-semibold text-dark mb-6">{copy.formTitle}</h2>
+			<h2 class="text-xl font-semibold tracking-tight text-dark mb-6">{copy.formTitle}</h2>
 
 			{#if formStatus === 'success'}
 				<div class="space-y-4 py-6">

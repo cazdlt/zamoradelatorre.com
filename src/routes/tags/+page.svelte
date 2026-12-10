@@ -24,13 +24,13 @@
 	<PageTitle title={ui[$lang].pages.tags} />
 	{#each postsByCategory as { category, posts } (category)}
 		<div class="text-left my-8">
-			<h2 id={category} class="text-2xl font-bold text-primary">
+			<h2 id={category} class="text-2xl font-semibold tracking-tight text-primary">
 				{category}
 			</h2>
 			<ul class="list-none pl-2 md:pl-6 mt-3 space-y-2">
 				{#each posts as post (post.path)}
 					<li class="flex flex-wrap items-baseline gap-x-4 gap-y-0.5">
-						<span class="text-sm text-dark/60 font-mono shrink-0">
+						<span class="font-mono text-xs text-dark/55 shrink-0">
 							{formatIsoDate(post.date)}
 						</span>
 						<a class="text-secondary hover:underline" href={post.path}>

@@ -3,6 +3,8 @@ export type Locale = 'es' | 'en';
 export type LocalizedText = Record<Locale, string>;
 
 export type Site = {
+	url: string;
+	defaultOgImage: string;
 	author: {
 		name: string;
 		fullName: string;
@@ -24,6 +26,8 @@ export type PageDefinition = {
 	onlyShowIn?: string[];
 	home?: {
 		img: string;
+		width: number;
+		height: number;
 		description: string;
 	};
 };

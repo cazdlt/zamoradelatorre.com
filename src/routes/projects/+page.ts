@@ -1,7 +1,6 @@
-import { getAllProjects } from '#lib/utils/posts.ts';
+import { redirect } from '@sveltejs/kit';
 import type { PageLoad } from './$types';
 
-export const load: PageLoad = async () => {
-	const allPosts = await getAllProjects();
-	return allPosts;
+export const load: PageLoad = () => {
+	redirect(301, '/blog');
 };

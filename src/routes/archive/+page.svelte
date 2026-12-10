@@ -23,13 +23,16 @@
 	<div class="timeline relative pl-4">
 		{#each sortedPostsByYear as { year, posts } (year)}
 			<div class="text-left my-8">
-				<span id={year.toString()} class="year relative text-2xl font-bold pl-4 text-primary">
+				<span
+					id={year.toString()}
+					class="year relative text-2xl font-semibold tracking-tight pl-4 text-primary"
+				>
 					{year}
 				</span>
 				<ul class="list-none pl-4 md:pl-8 mt-3 space-y-2">
 					{#each posts as post (post.path)}
 						<li class="flex flex-wrap items-baseline gap-x-4 gap-y-0.5">
-							<span class="text-sm text-dark/60 w-16 shrink-0">
+							<span class="font-mono text-xs text-dark/55 w-16 shrink-0">
 								{formatMonthDay(post.date, $lang)}
 							</span>
 							<a class="text-secondary hover:underline" href={post.path}>

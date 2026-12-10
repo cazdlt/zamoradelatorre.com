@@ -1,7 +1,7 @@
-import { getAllBlogPosts } from '#lib/utils/posts.ts';
+import { getAllPosts } from '#lib/utils/posts.ts';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = async () => {
-	const allPosts = await getAllBlogPosts();
-	return allPosts;
+	const blog = await getAllPosts();
+	return { blog };
 };
