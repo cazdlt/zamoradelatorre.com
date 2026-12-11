@@ -23,9 +23,9 @@
 <ul class="list-none m-0 p-0">
 	{#each pages as pag (pag.path)}
 		{#if !pag.onlyShowIn || inOnlyShowIn(pag) || inCurrentPath(pag)}
-			<li class="nav-item inline-block text-secondary text-sm">
+			<li class="nav-item inline-block text-dark/65 text-sm">
 				<a
-					class="transition-colors hover:text-primary {inCurrentPath(pag)
+					class="transition-colors hover:text-secondary {inCurrentPath(pag)
 						? 'text-primary font-semibold'
 						: ''}"
 					href={pag.path}

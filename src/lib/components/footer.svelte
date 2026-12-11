@@ -25,7 +25,7 @@
 				href="https://github.com/cazdlt/zamoradelatorre.com"
 				target="_blank"
 				rel="noreferrer"
-				class="text-primary hover:underline"
+				class="text-secondary hover:underline"
 			>
 				{copy.source}
 			</a>
@@ -34,13 +34,13 @@
 				href="https://github.com/renyuanz/leonids/tree/leonids-jekyll"
 				target="_blank"
 				rel="noreferrer"
-				class="text-primary hover:underline"
+				class="text-secondary hover:underline"
 			>
 				leonids
 			</a>
 			· {copy.builtWith}
 			<a
-				class="inline-block text-[#ff3e00] hover:underline"
+				class="inline-block text-secondary hover:underline"
 				href="https://svelte.dev/docs/kit"
 				target="_blank"
 				rel="noreferrer"

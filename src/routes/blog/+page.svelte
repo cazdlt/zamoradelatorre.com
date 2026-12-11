@@ -9,6 +9,8 @@
 </script>
 
 <div class="max-w-3xl mx-auto my-8 md:my-12 px-2">
-	<PageTitle title={ui[$lang].pages.blog} />
+	<div class="text-center">
+		<PageTitle title={ui[$lang].pages.blog} />
+	</div>
 	<PostListing posts={data.blog} />
 </div>

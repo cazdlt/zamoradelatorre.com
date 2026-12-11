@@ -1,9 +1,15 @@
 import type { PageDefinition, Site } from '#lib/types/site.d.ts';
 
 export const site: Site = {
+	url: 'https://zamoradelatorre.com',
+	defaultOgImage: '/img/home/cocuy.jpg',
 	author: {
 		name: 'Andrés Zamora',
 		fullName: 'Camilo Andrés Zamora de la Torre',
+		job: {
+			en: 'ai, music & tinkering',
+			es: 'ia, música y cacharreo'
+		},
 		email: 'cazdlt@gmail.com',
 		socials: {
 			lastfm: 'cazdlt',
@@ -35,17 +41,10 @@ export const pages: PageDefinition[] = [
 		path: '/blog',
 		mainSidebar: true,
 		home: {
-			img: '/img/home/cocuy.jpg',
+			img: '/img/home/cocuy.webp',
+			width: 1008,
+			height: 567,
 			description: 'PNN El Cocuy'
-		}
-	},
-	{
-		title: { en: 'projects', es: 'proyectos' },
-		path: '/projects',
-		mainSidebar: true,
-		home: {
-			img: '/img/home/canaletal.jpg',
-			description: 'Canaletal, Bolívar'
 		}
 	},
 	{
@@ -53,7 +52,9 @@ export const pages: PageDefinition[] = [
 		path: '/about',
 		mainSidebar: true,
 		home: {
-			img: '/img/home/iglesia.jpg',
+			img: '/img/home/iglesia.webp',
+			width: 1024,
+			height: 683,
 			description: 'Canaletal, Bolívar'
 		}
 	},
@@ -62,7 +63,9 @@ export const pages: PageDefinition[] = [
 		path: '/contact',
 		mainSidebar: true,
 		home: {
-			img: '/img/home/norosi.jpg',
+			img: '/img/home/norosi.webp',
+			width: 1200,
+			height: 800,
 			description: 'Norosí, Bolívar'
 		}
 	},
@@ -70,12 +73,12 @@ export const pages: PageDefinition[] = [
 		title: { en: 'archive', es: 'archivo' },
 		path: '/archive',
 		mainSidebar: false,
-		onlyShowIn: ['/tags', '/blog', '/projects', '/post']
+		onlyShowIn: ['/tags', '/blog', '/post']
 	},
 	{
 		title: { en: 'tags', es: 'etiquetas' },
 		path: '/tags',
-		onlyShowIn: ['/archive', '/blog', '/projects', '/post'],
+		onlyShowIn: ['/archive', '/blog', '/post'],
 		mainSidebar: false
 	}
 ];

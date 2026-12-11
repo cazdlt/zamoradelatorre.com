@@ -31,8 +31,8 @@
 
 <div class="max-w-3xl mx-auto my-8 md:my-12 px-2 space-y-12">
 	<header class="space-y-4">
-		<PageTitle title={ui[$lang].pages.about} />
-		<p class="text-sm text-dark/60">
+		<PageTitle title={ui[$lang].pages.about} description={content.kicker} />
+		<p class="font-mono text-xs text-dark/55">
 			{content.kicker}
 		</p>
 		<div class="space-y-4 text-base md:text-lg leading-relaxed text-dark/85">
@@ -60,7 +60,7 @@
 	</header>
 
 	<section class="space-y-5">
-		<h2 class="text-2xl font-semibold text-dark border-b border-dark/10 pb-2">
+		<h2 class="text-xl font-semibold tracking-tight text-dark border-b border-dark/10 pb-2">
 			{content.nowHeading}
 		</h2>
 		<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -76,7 +76,7 @@
 	</section>
 
 	<section class="space-y-4">
-		<h2 class="text-2xl font-semibold text-dark border-b border-dark/10 pb-2">
+		<h2 class="text-xl font-semibold tracking-tight text-dark border-b border-dark/10 pb-2">
 			{content.personalHeading}
 		</h2>
 		<ul class="space-y-2 text-base text-dark/85 list-disc list-inside">

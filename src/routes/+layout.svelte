@@ -23,12 +23,12 @@
 <Head />
 
 <div class="flex min-h-screen w-full text-dark font-sans flex-col lg:flex-row">
-	<div class="lg:sticky lg:top-0 lg:h-screen lg:w-64 lg:shrink-0">
+	<div class="lg:sticky lg:top-0 lg:h-screen lg:w-72 lg:shrink-0">
 		<Sidebar />
 	</div>
 	<div class="relative bg-white flex-1 min-w-0 flex flex-col min-h-screen px-4 md:px-8">
 		<div
-			class="absolute top-4 right-5 md:right-8 z-20 flex items-center gap-1.5 text-xs tracking-wide"
+			class="absolute top-4 right-5 md:right-8 z-20 flex items-center gap-1.5 font-mono text-xs tracking-wide"
 			role="group"
 			aria-label="Language"
 		>
